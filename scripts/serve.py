@@ -38,10 +38,10 @@ class Handler(SimpleHTTPRequestHandler):
         if path=='/api/h41':
             try:return self.json_response(self.snapshot())
             except (OSError,ValueError):return self.json_response({'error':'snapshot_unavailable'},503)
-        if path=='/':self.path='/FedBalanceSheet_v1.html'
+        if path=='/':self.path='/v5.html'
         # Expose only the dashboard and its public data/assets, not Git or scripts.
         path=urllib.parse.unquote(urllib.parse.urlparse(self.path).path)
-        if '..' in Path(path).parts or not (path in ('/FedBalanceSheet_v1.html','/FedBalanceSheet_v2.html','/FedBalanceSheet_v3.html') or path.startswith('/assets/') or path in ('/language-table.csv','/data/quality-report.json')):
+        if '..' in Path(path).parts or not (path in ('/v5.html','/FedBalanceSheet_v1.html','/FedBalanceSheet_v2.html','/FedBalanceSheet_v3.html') or path.startswith('/assets/') or path in ('/language-table.csv','/data/quality-report.json')):
             return self.json_response({'error':'not_found'},404)
         return super().do_GET()
 
@@ -65,7 +65,7 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--port',type=int,default=8765);parser.add_argument('--open',action='store_true');args=parser.parse_args()
     handler=functools.partial(Handler,directory=str(ROOT))
     with ThreadingHTTPServer(('127.0.0.1',args.port),handler) as server:
-        url=f'http://127.0.0.1:{server.server_port}/FedBalanceSheet_v1.html'
+        url=f'http://127.0.0.1:{server.server_port}/v5.html'
         print('FED Balance Sheet: '+url,flush=True)
         if args.open:webbrowser.open(url)
         server.serve_forever()
