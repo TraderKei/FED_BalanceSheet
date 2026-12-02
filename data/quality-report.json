@@ -1,7 +1,7 @@
 {
-  "rowCount": 684,
+  "rowCount": 688,
   "startDate": "2013-09-25",
-  "endDate": "2026-10-28",
+  "endDate": "2026-11-25",
   "duplicateDates": 0,
   "netLiquidityMissingDates": [
     "2013-12-25",
@@ -14,7 +14,8 @@
     "2020-11-11",
     "2024-06-19",
     "2024-12-25",
-    "2025-01-01"
+    "2025-01-01",
+    "2026-11-11"
   ],
   "missingByField": {
     "totalAssets": 0,
@@ -56,13 +57,13 @@
     "bankPremises": 0,
     "foreignCurrencyAssets": 0,
     "otherAssetsReported": 0,
-    "onRrp": 11,
-    "netLiquidity": 11
+    "onRrp": 12,
+    "netLiquidity": 12
   },
-  "bridgesValidated": 2583,
+  "bridgesValidated": 2594,
   "roundingToleranceMillions": 5,
-  "latestAssetDifferenceMillions": -1,
-  "latestLiabilityDifferenceMillions": -1,
+  "latestAssetDifferenceMillions": 1,
+  "latestLiabilityDifferenceMillions": 0,
   "latestTreasuryDifferenceMillions": -1,
   "onRrpVsH41OthersDifferences": [
     {
@@ -132,15 +133,15 @@
   ],
   "assetBreakdownUnavailableBefore": "2013-09-25",
   "fundingMissingByField": {
-    "sofr": 412,
-    "effr": 412,
+    "sofr": 413,
+    "effr": 413,
     "iorb": 410,
-    "sofrIorbSpreadBp": 413,
-    "effrIorbSpreadBp": 413,
-    "standingRepoUsage": 412
+    "sofrIorbSpreadBp": 414,
+    "effrIorbSpreadBp": 414,
+    "standingRepoUsage": 413
   },
   "filteredOperations": {
-    "nonReverseRepo": 2177
+    "nonReverseRepo": 2215
   },
   "filteredStandingRepoOperations": {
     "smallValueExercise": 11,
