@@ -1,7 +1,7 @@
 {
-  "rowCount": 688,
+  "rowCount": 691,
   "startDate": "2013-09-25",
-  "endDate": "2026-11-25",
+  "endDate": "2026-12-16",
   "duplicateDates": 0,
   "netLiquidityMissingDates": [
     "2013-12-25",
@@ -60,11 +60,11 @@
     "onRrp": 12,
     "netLiquidity": 12
   },
-  "bridgesValidated": 2594,
+  "bridgesValidated": 2605,
   "roundingToleranceMillions": 5,
-  "latestAssetDifferenceMillions": 1,
-  "latestLiabilityDifferenceMillions": 0,
-  "latestTreasuryDifferenceMillions": -1,
+  "latestAssetDifferenceMillions": 0,
+  "latestLiabilityDifferenceMillions": -1,
+  "latestTreasuryDifferenceMillions": 1,
   "onRrpVsH41OthersDifferences": [
     {
       "date": "2014-12-10",
@@ -141,7 +141,7 @@
     "standingRepoUsage": 413
   },
   "filteredOperations": {
-    "nonReverseRepo": 2215
+    "nonReverseRepo": 2243
   },
   "filteredStandingRepoOperations": {
     "smallValueExercise": 11,
